@@ -1,3 +1,23 @@
+<img width="1343" height="642" alt="01" src="https://github.com/user-attachments/assets/dd89e098-57fd-4a0f-9ebd-4dd9725f83cf" />
+
+<img width="1352" height="639" alt="02" src="https://github.com/user-attachments/assets/6f7b70fd-7b8a-4afa-8cee-b1e68b8710f8" />
+
+<img width="1362" height="628" alt="03" src="https://github.com/user-attachments/assets/8e7cf6d8-65dd-4295-b815-37d4d21a9aaf" />
+
+<img width="1355" height="643" alt="04" src="https://github.com/user-attachments/assets/627fa3d6-8307-41cb-8904-1ea8a5fd56ed" />
+
+<img width="1366" height="633" alt="05" src="https://github.com/user-attachments/assets/3a49a11f-20c6-4b79-ba8d-8ee576a510d8" />
+
+<img width="1353" height="624" alt="06" src="https://github.com/user-attachments/assets/53f99f0d-11b0-47db-8563-c836c64cffd7" />
+
+
+
+
+
+
+
+
+
 # SB REST API Project - Theatre Ticket Booking
 
 ## Technology
