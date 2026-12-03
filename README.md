@@ -1,9 +1,3 @@
-##Live demo:
-
-**Live Website:**[Theatre Ticket Booking System].
-
-https://cinebook-theatre-ticket-booking-production-12c226fe.up.railway.app/
-
 
 # SB REST API Project - Theatre Ticket Booking
 
@@ -62,6 +56,12 @@ Hibernate creates/updates the `TheatreBookings` table. `DATABASE.sql` is also su
 - `records.html` – Booking table with date/movie/customer search and cancellation.
 
 The seat layout is a frontend selection interface. The current REST API and database store the number of seats booked, not individual seat numbers or live seat inventory.
+
+##Live demo:
+
+**Live Website:**[Theatre Ticket Booking System].
+
+https://cinebook-theatre-ticket-booking-production-12c226fe.up.railway.app/
 
 
 <img width="1343" height="642" alt="01" src="https://github.com/user-attachments/assets/80ab1d5f-2456-42a6-8fb4-380f2633b3ca" />
