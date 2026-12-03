@@ -4,35 +4,6 @@
 
 https://cinebook-theatre-ticket-booking-production-12c226fe.up.railway.app/
 
-<img width="1343" height="642" alt="01" src="https://github.com/user-attachments/assets/80ab1d5f-2456-42a6-8fb4-380f2633b3ca" />
-
-
-<img width="1352" height="639" alt="02" src="https://github.com/user-attachments/assets/32c973a3-dc3b-494b-bc52-f435185fd42b" />
-
-
-<img width="1362" height="628" alt="03" src="https://github.com/user-attachments/assets/60cc5b05-6798-4d06-97d1-59bc2b13797b" />
-
-
-<img width="1355" height="643" alt="04" src="https://github.com/user-attachments/assets/e76ec351-4808-44c9-ab9c-d27b04c85eba" />
-
-
-<img width="1366" height="633" alt="05" src="https://github.com/user-attachments/assets/ff0de52a-3523-47ed-8f28-318583fc57eb" />
-
-
-
-<img width="1353" height="624" alt="06" src="https://github.com/user-attachments/assets/91e5f125-6d4a-487e-9d46-f5ad1cfe7ffa" />
-
-
-
-
-
-
-
-
-
-
-
-
 
 # SB REST API Project - Theatre Ticket Booking
 
@@ -91,3 +62,31 @@ Hibernate creates/updates the `TheatreBookings` table. `DATABASE.sql` is also su
 - `records.html` – Booking table with date/movie/customer search and cancellation.
 
 The seat layout is a frontend selection interface. The current REST API and database store the number of seats booked, not individual seat numbers or live seat inventory.
+
+
+<img width="1343" height="642" alt="01" src="https://github.com/user-attachments/assets/80ab1d5f-2456-42a6-8fb4-380f2633b3ca" />
+
+
+<img width="1352" height="639" alt="02" src="https://github.com/user-attachments/assets/32c973a3-dc3b-494b-bc52-f435185fd42b" />
+
+
+<img width="1362" height="628" alt="03" src="https://github.com/user-attachments/assets/60cc5b05-6798-4d06-97d1-59bc2b13797b" />
+
+
+<img width="1355" height="643" alt="04" src="https://github.com/user-attachments/assets/e76ec351-4808-44c9-ab9c-d27b04c85eba" />
+
+
+<img width="1366" height="633" alt="05" src="https://github.com/user-attachments/assets/ff0de52a-3523-47ed-8f28-318583fc57eb" />
+
+
+
+<img width="1353" height="624" alt="06" src="https://github.com/user-attachments/assets/91e5f125-6d4a-487e-9d46-f5ad1cfe7ffa" />
+
+
+
+
+
+
+
+
+
